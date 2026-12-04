@@ -42,5 +42,13 @@
   {
     "IdEquipo": 17,
     "UrlsFoto": "img/equipo4foto2.jpeg, img/equipo4foto3.jpeg, img/equipo4foto4.jpeg, img/equipo17foto5.jpeg, img/equipo4foto6.jpeg, img/equipo4foto7.jpeg"
+  },
+  {
+    "IdEquipo": 20,
+    "UrlsFoto": "img/equipo20foto2.jpeg, img/equipo20foto3.jpeg, img/equipo20foto4.jpeg, img/equipo20foto5.jpeg, img/equipo20foto6.jpeg, img/equipo20foto7.jpeg, img/equipo20foto8.jpeg"
+  },
+  {
+    "IdEquipo": 21,
+    "UrlsFoto": "img/equipo21foto2.jpeg, img/equipo21foto3.jpeg, img/equipo21foto4.jpeg, img/equipo21foto5.jpeg, img/equipo21foto6.jpeg"
   }
 ]
