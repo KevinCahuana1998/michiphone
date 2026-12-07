@@ -355,7 +355,7 @@
     "Descripcion": "Equipo seminuevo en excelentes condiciones, pantalla impecable sin ningún arañazo. Batería original al 94%. Incluye accesorios de regalo, mica, cable y cubo de carga.",
     "FechaIngreso": "03/12/2026",
     "EsLiquidacion": false,
-    "EnStock": true,
+    "EnStock": false,
     "EsVisible": true,
     "Orden": 96
   }
