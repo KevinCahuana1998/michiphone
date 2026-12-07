@@ -58,7 +58,7 @@
       }
     }
     var message = 'Hola, estoy interesado en el ' + details + ' que vi en MichiPhone. ¿Sigue disponible?';
-    return 'https://wa.me/51922072450?text=' + encodeURIComponent(message);
+    return 'https://wa.me/51918970693?text=' + encodeURIComponent(message);
   }
 
   var DEFAULT_IMAGE = 'img/fotopordefecto.jpg';
