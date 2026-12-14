@@ -31,7 +31,7 @@
     "Descripcion": "Equipo impecable sin ningún detalle, cuenta con batería original al 100%. Incluye accesorios de regalo, case, mica, cable y cubo de carga.",
     "FechaIngreso": "28/11/2026",
     "EsLiquidacion": false,
-    "EnStock": true,
+    "EnStock": false,
     "EsVisible": true,
     "Orden": 4
   },
